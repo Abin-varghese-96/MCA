@@ -1,0 +1,243 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background: #f3f4f7;
+    scroll-behavior: smooth;
+  }
+
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(45deg, #11cbc2, #000000);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .navbar h1 {
+    font-size: 1.8rem;
+  }
+
+  .nav-links {
+    list-style: none;
+  }
+
+  .nav-links li {
+    display: inline;
+    margin: 0 1rem;
+  }
+
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover {
+    color: #f60000;
+  }
+
+  /* Main Header */
+  .main-header {
+    margin-top: 5px;
+    text-align: center;
+    padding: 4rem;
+    background: linear-gradient(45deg, #000000, #17e8d7);
+    color: #fff;
+  }
+
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid #fff;
+  }
+
+  .main-header h2 {
+    font-size: 2.5rem;
+    margin-top: 0.5rem;
+    animation: fadeIn 1s ease-in;
+  }
+
+  .main-header p {
+    font-size: 1.2rem;
+    color: #f8f0f0;
+  }
+
+  /* Keyframe Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* About Section */
+  .about-section {
+    padding: 3rem;
+    background-color: #fff;
+    text-align: center;
+  }
+
+  .about-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+  background: linear-gradient(135deg, #02e1ff, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  }
+
+  .about-section p {
+    max-width: 1000px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: #555;
+  }
+
+  /* Skills Section */
+  .skills-section {
+    padding: 3rem;
+    background-color: #eaeaea;
+    text-align: center;
+  }
+
+  .skills-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #02e1ff, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+
+
+  }
+
+  .skills-cards {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  .card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: #f39c12;
+  }
+
+  /* Projects Section */
+  .projects-section {
+    padding: 3rem;
+    background-color: #fff;
+    text-align: center;
+  }
+
+  .projects-section h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+  background: linear-gradient(135deg, #02e1ff, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  }
+
+  .project-cards {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .project-card {
+    background: linear-gradient(135deg, #000000, #1cfff7);
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 1.5rem;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  .project-card h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #333;
+    color: #fff;
+    margin-top: 2rem;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+  .galimg{
+    display: flex;
+  
+  }
+  .column1
+  {
+    width: 100%;
+  }
+  .column
+  {
+    padding-left: 10px;
+  }
+  .image-grid
+  {
+    margin-top: 10px;
+  }
+  .town
+  {
+    padding-left: 45%;
+  }

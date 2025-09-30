@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  
+</head>
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .btn-g{
+    text-decoration: none;
+    color: #000;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #000000, #1cfff7);
+  }
+
+  .contact-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+  }
+
+  .contact-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #1cfff7;
+  }
+
+  .contact-container p {
+    margin-bottom: 2rem;
+    color: #d1d1d1;
+  }
+
+  .contact-container input,
+  .contact-container textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    color: #333;
+    background: rgba(255, 255, 255, 0.8);
+  }
+
+  .contact-container textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+
+  .contact-container input:focus,
+  .contact-container textarea:focus {
+    outline: 2px solid #1cfff7;
+    box-shadow: 0 0 10px rgba(28, 255, 247, 0.5);
+  }
+
+  .contact-container button {
+    background: #1cfff7;
+    color: #000;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .contact-container button:hover {
+    background: #00b4b4;
+    color: #fff;
+  }
+</style>
+<body>
+
+   
+
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>Feel free to reach out with any questions or comments!</p>
+    <form action="#" method="post">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="tel" name="phone" placeholder="Your Phone Number" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Submit</button> <button><a class="btn-g" href="/index.html">Go Back</a></button>
+      
+    </form>
+
+    
+  </div>
+
+</body>
+</html>
